@@ -26,9 +26,10 @@
   </div>
   <div class="exploration-stream">
     {% for item in exploration_log %}
-      <span class="exploration-item">
-        <span class="exploration-topic">{{ item.topic }}</span>{% if item.current %}<span class="exploring-pill">Currently exploring</span>{% endif %}
-      </span>{% if not loop.last %} <span class="exploration-sep">·</span> {% endif %}
+    <span class="exploration-item">
+      <span class="exploration-topic">{{ item.topic }}</span>{% if item.current
+      %}<span class="exploring-pill">Currently exploring</span>{% endif %} </span
+    >{% if not loop.last %} <span class="exploration-sep">·</span> {% endif %}
     {% endfor %}
   </div>
 </section>
@@ -146,19 +147,48 @@
     <h2>Contact & Links</h2>
   </div>
   <div class="post-content">
-    <p>
-      Find my code and ongoing work on
-      <a href="https://github.com/CipherZ3r0" target="_blank" rel="noopener"
-        >GitHub (@CipherZ3r0)</a
-      >
-      or connect professionally on
-      <a
-        href="https://www.linkedin.com/in/nilaxmodi"
-        target="_blank"
-        rel="noopener"
-        >LinkedIn</a
-      >.
-    </p>
+    <p>Feel free to reach out directly or find my work online:</p>
+    <ul class="contact-list">
+      <li>
+        <span class="contact-label">Email</span>
+        <span class="contact-value">
+          <a href="mailto:nilax.pln@gmail.com">nilax.pln@gmail.com</a>
+          <button type="button" class="copy-btn" aria-label="Copy email" title="Copy email">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+          </button>
+        </span>
+      </li>
+      <li>
+        <span class="contact-label">Phone</span>
+        <span class="contact-value">
+          <a href="tel:+919898035606">+91 9898035606</a>
+          <button type="button" class="copy-btn" aria-label="Copy phone number" title="Copy phone number">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+          </button>
+        </span>
+      </li>
+      <li>
+        <span class="contact-label">GitHub</span>
+        <a href="https://github.com/CipherZ3r0" target="_blank" rel="noopener"
+          >@CipherZ3r0 ↗</a
+        >
+      </li>
+      <li>
+        <span class="contact-label">LinkedIn</span>
+        <a
+          href="https://www.linkedin.com/in/nilax-modi"
+          target="_blank"
+          rel="noopener"
+          >nilax-modi ↗</a
+        >
+      </li>
+    </ul>
   </div>
 </section>
 {% endblock %}
