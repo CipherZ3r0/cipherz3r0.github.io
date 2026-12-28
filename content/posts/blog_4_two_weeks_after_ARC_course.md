@@ -6,6 +6,7 @@ tags:
 - weekly-update
 - development
 - learning
+- product building
 ---
 
 It's been a couple of weeks since my last update, and things have finally started falling back into place.
