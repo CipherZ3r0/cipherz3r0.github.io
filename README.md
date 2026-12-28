@@ -17,7 +17,7 @@ This repository hosts the source for **Nilax Modi (Cipherz3r0)**'s personal engi
 python -m pip install -r requirements.txt
 
 # Build the site
-python build.py
+python src/build.py
 
 # Preview locally (any static file server works)
 python -m http.server --directory site 8000

@@ -1,6 +1,6 @@
 ---
 
-title: 'A Little About "ME"'
+title: 'A Little About "ME (week 0)"'
 date: 2026-11-20
 description: "A little about who I am, the things I work on, and what you'll find here (hopefully without too much yapping)."
 tags:

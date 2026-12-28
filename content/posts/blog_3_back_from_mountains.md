@@ -1,5 +1,5 @@
 ---
-title: 'Transitioning back from Mountains to Work is hitting me hard'
+title: 'Transitioning back from Mountains to Work is hitting me hard (week 2 & 3)'
 date: 2026-12-14
 description: "After 15 days of rock climbing, mountain life, and a refreshing change of routine, I'm back to college and work. Turns out, getting back into the usual rhythm isn't as easy as I expected."
 tags:

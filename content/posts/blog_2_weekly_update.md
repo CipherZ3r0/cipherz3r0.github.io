@@ -1,5 +1,5 @@
 ---
-title: 'Some Code, Some Design, and a Change of Scenery'
+title: 'Some Code, Some Design, and a Change of Scenery (week 1)'
 date: 2026-11-26
 description: "A little client work, my first monitoring project in Go, some design work for Hindu Scrolls, and a climbing trip on the horizon."
 tags:
